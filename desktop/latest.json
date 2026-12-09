@@ -1,0 +1,11 @@
+{
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZU5neDBNMytIbjA3WFMyY0NXSzRneG0raXdJcFkweHhKMEtUNFZiSU9Tc2toL3c3RXFGMUhmaVVkU3dieUFNQ0VmMDdqTmtZbXVLYmdGak9Sc1dEb0oxb1BweTB5S0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQyMDg5CWZpbGU6Vm94bHlfMC4xLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45CjNHQ0g2cW5nUERqbDJ1NktWaUkvT0lHMmI0WXhCWUFzS01ZaUc2N0dlMkM5dDFZNTVuMjZjNVBVUVlYK1dCNlI5Yks3WWNCMlZtU3Y2dU1DS3NpOER3PT0K",
+      "url": "https://github.com/finalcircuitgame-crypto/Voxly-Releases/releases/download/desktop-v0.1.9/Voxly_0.1.9_x64-setup.exe"
+    }
+  },
+  "notes": "Voxly Desktop 0.1.9",
+  "pub_date": "2026-12-09T18:48:10Z",
+  "version": "0.1.9"
+}
